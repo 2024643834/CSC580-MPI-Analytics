@@ -1,0 +1,13 @@
+# build output
+bin/
+*.exe
+*.obj
+*.bin
+__pycache__/
+# practice, demo and old runs; only the final cluster results are published
+Iman/results/*
+!Iman/results/cluster/
+distribution_log.csv
+# the report contains student IDs
+Report/
+DataEngineer/

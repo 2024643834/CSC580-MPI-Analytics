@@ -1,0 +1,6 @@
+# One laptop per line: <IP address> <processes>. The master must be first.
+# These are the addresses of the final run (31 Dec 2026). Check with ipconfig, they can change.
+192.168.137.1   1   # Member 1 - Haris (Master)
+192.168.137.106 1   # Member 2 - Zikri (Worker)
+192.168.137.61  1   # Member 3 - Aiman (Worker)
+192.168.137.97  1   # Member 4 - Iman  (Worker)
